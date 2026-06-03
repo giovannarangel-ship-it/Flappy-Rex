@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flappy Rex</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="menu">
+        <h1>FLAPPY REX</h1>
+
+        <p>
+            Passe pelas pilastras, colete moedas e sobreviva!
+        </p>
+
+        <button id="btnJogar">
+            JOGAR
+        </button>
+    </div>
+
+    <div id="hud">
+
+        <div class="info">
+            🏆 Pontos:
+            <span id="pontuacao">0</span>
+        </div>
+
+        <div class="info">
+            🪙 Moedas:
+            <span id="moedas">0</span>
+        </div>
+
+        <div class="info">
+            ⭐ Recorde:
+            <span id="recorde">0</span>
+        </div>
+
+    </div>
+
+    <canvas
+        id="gameCanvas"
+        width="1000"
+        height="550">
+    </canvas>
+
+    <div id="gameOver">
+
+        <h2>GAME OVER</h2>
+
+        <p>
+            Use 1 moeda para continuar.
+        </p>
+
+        <div class="botoes">
+
+            <button id="btnReviver">
+                Reviver
+            </button>
+
+            <button id="btnReiniciar">
+                Reiniciar
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="java.js"></script>
+
+</body>
+
+</html>
